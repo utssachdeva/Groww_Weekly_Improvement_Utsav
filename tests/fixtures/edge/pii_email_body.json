@@ -1,0 +1,14 @@
+[
+  {
+    "review_id": "p2-email-1",
+    "text": "Please email me at user@gmail.com about the stuck withdrawal issue today.",
+    "rating": 1,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-email-2",
+    "text": "Support never replied when I mailed a.b+x@groww.in last Monday morning.",
+    "rating": 2,
+    "submitted_at": "2026-12-02T11:00:00Z"
+  }
+]

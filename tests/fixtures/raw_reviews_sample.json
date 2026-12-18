@@ -1,0 +1,154 @@
+[
+  {
+    "reviewId": "syn-001",
+    "score": 1,
+    "title": "KYC stuck",
+    "content": "KYC keeps failing after uploading Aadhaar photo. Support chat never connects.",
+    "at": "2026-11-20T08:15:00Z",
+    "packageName": "com.nextbillion.groww"
+  },
+  {
+    "review_id": "syn-002",
+    "rating": 2,
+    "text": "Orders take forever to execute during market open. App freezes on the order pad.",
+    "submitted_at": "2026-11-22T10:00:00Z"
+  },
+  {
+    "reviewId": "syn-003",
+    "score": 5,
+    "body": "Clean UI and SIP setup is easy. Happy with mutual fund experience.",
+    "date": "2026-11-25T14:30:00+05:30"
+  },
+  {
+    "id": "syn-004",
+    "rating": 1,
+    "content": "Bank account linking failed three times. Shows generic error only.",
+    "at": "2026-11-28T06:45:00Z"
+  },
+  {
+    "reviewId": "syn-005",
+    "score": 3,
+    "text": "Charts are good but notifications for price alerts arrive late.",
+    "submittedAt": "2026-12-01T12:00:00Z"
+  },
+  {
+    "review_id": "syn-006",
+    "rating": 2,
+    "content": "Withdrawal to bank took 4 days. Status page stays on processing.",
+    "at": "2026-12-02T09:20:00Z"
+  },
+  {
+    "reviewId": "syn-007",
+    "score": 4,
+    "body": "Love the watchlist. Wish there was a dark mode toggle on Android.",
+    "date": "2026-12-03T18:00:00Z"
+  },
+  {
+    "review_id": "syn-008",
+    "rating": 1,
+    "text": "App crashed twice while placing a market order for Nifty ETF.",
+    "submitted_at": "2026-12-04T05:10:00Z"
+  },
+  {
+    "reviewId": "syn-009",
+    "score": 5,
+    "content": "Onboarding was smooth. Portfolio view is clear for a beginner.",
+    "at": "2026-12-05T11:11:00Z"
+  },
+  {
+    "id": "syn-010",
+    "rating": 2,
+    "content": "Customer support replies with templates. Issue with IPO allotment still open.",
+    "at": "2026-12-06T07:40:00Z"
+  },
+  {
+    "reviewId": "syn-011",
+    "score": 3,
+    "text": "Search for stocks is slow. Typing lag on older phones.",
+    "submitted_at": "2026-12-07T16:25:00Z"
+  },
+  {
+    "review_id": "syn-012",
+    "rating": 1,
+    "body": "UPI mandate for SIP failed. Had to cancel and recreate the SIP.",
+    "date": "2026-12-08T08:05:00Z"
+  },
+  {
+    "reviewId": "syn-013",
+    "score": 4,
+    "content": "Mutual fund returns graph is helpful. Keep improving filters.",
+    "at": "2026-12-09T13:50:00Z"
+  },
+  {
+    "review_id": "syn-014",
+    "rating": 2,
+    "text": "Login with fingerprint works but OTP for sensitive actions is unreliable.",
+    "submitted_at": "2026-12-10T04:30:00Z"
+  },
+  {
+    "reviewId": "syn-015",
+    "score": 5,
+    "content": "Best app for tracking SIPs. Charges are transparent.",
+    "at": "2026-12-10T19:00:00Z"
+  },
+  {
+    "id": "syn-016",
+    "rating": 1,
+    "content": "Demat account opening stuck at e-sign step for two days.",
+    "at": "2026-12-11T09:00:00Z"
+  },
+  {
+    "reviewId": "syn-017",
+    "score": 3,
+    "text": "Okay for investing but F&O margins shown are confusing.",
+    "submitted_at": "2026-12-11T15:45:00Z"
+  },
+  {
+    "review_id": "syn-018",
+    "rating": 2,
+    "body": "App asks to update every week. After update, watchlists reset once.",
+    "date": "2026-12-12T06:20:00Z"
+  },
+  {
+    "reviewId": "syn-019",
+    "score": 4,
+    "content": "Statement download as PDF works well. Share to email is handy.",
+    "at": "2026-12-12T20:10:00Z"
+  },
+  {
+    "review_id": "syn-020",
+    "rating": 1,
+    "text": "Cannot sell holdings today. Sell button greyed out with no reason.",
+    "submitted_at": "2026-12-13T08:55:00Z"
+  },
+  {
+    "reviewId": "syn-021",
+    "score": 5,
+    "content": "Simple for first-time investors. Liked the learning videos.",
+    "at": "2026-12-13T12:30:00Z"
+  },
+  {
+    "id": "syn-022",
+    "rating": 2,
+    "content": "Price charts freeze when switching from 1D to 1W timeframe.",
+    "at": "2026-12-13T17:00:00Z"
+  },
+  {
+    "reviewId": "syn-023",
+    "score": 3,
+    "text": "Average experience overall. Funds credit faster than withdrawals usually.",
+    "submitted_at": "2026-12-14T05:00:00Z"
+  },
+  {
+    "review_id": "syn-024",
+    "rating": 1,
+    "body": "Verification email never arrived. Stuck before placing first order.",
+    "date": "2026-12-14T07:15:00Z"
+  },
+  {
+    "reviewId": "syn-025",
+    "score": 4,
+    "content": "Portfolio summary on home screen is useful. Looking for more insights.",
+    "at": "2026-12-14T09:40:00Z"
+  }
+]

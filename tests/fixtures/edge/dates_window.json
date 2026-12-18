@@ -1,0 +1,56 @@
+[
+  {
+    "reviewId": "d-iso",
+    "content": "ISO date inside window with enough English words kept here.",
+    "score": 2,
+    "at": "2026-10-20T12:00:00Z"
+  },
+  {
+    "reviewId": "d-unix-ms",
+    "content": "Unix millisecond timestamp inside window with enough English words.",
+    "score": 3,
+    "at": 1792497600000
+  },
+  {
+    "reviewId": "d-dmy",
+    "content": "DMY date inside window with enough English words to keep it.",
+    "score": 1,
+    "at": "15/11/2026"
+  },
+  {
+    "reviewId": "d-naive",
+    "content": "Naive datetime treated as UTC with enough English words kept.",
+    "score": 4,
+    "at": "2026-11-01 08:30:00"
+  },
+  {
+    "reviewId": "d-old",
+    "content": "Too old for ten week lookback from fixed now with enough words.",
+    "score": 2,
+    "at": "2026-08-01T00:00:00Z"
+  },
+  {
+    "reviewId": "d-future",
+    "content": "Future date should drop even with enough English words present.",
+    "score": 5,
+    "at": "2027-01-01T00:00:00Z"
+  },
+  {
+    "reviewId": "d-bad",
+    "content": "Unparseable date should drop even with enough English words here.",
+    "score": 3,
+    "at": "not-a-date"
+  },
+  {
+    "reviewId": "d-9w",
+    "content": "Nine weeks ago should be in for lookback ten with English words.",
+    "score": 1,
+    "at": "2026-10-13T12:00:00Z"
+  },
+  {
+    "reviewId": "d-13w",
+    "content": "Thirteen weeks ago should be out for lookback ten with words.",
+    "score": 1,
+    "at": "2026-09-15T12:00:00Z"
+  }
+]

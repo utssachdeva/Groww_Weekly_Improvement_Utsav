@@ -1,0 +1,16 @@
+[
+  {
+    "reviewId": "wp-ok",
+    "content": "Correct Groww package review with enough English words to keep.",
+    "score": 2,
+    "at": "2026-12-01T00:00:00Z",
+    "packageName": "com.nextbillion.groww"
+  },
+  {
+    "reviewId": "wp-bad",
+    "content": "Wrong product must not mix even with enough English words here.",
+    "score": 1,
+    "at": "2026-12-01T00:00:00Z",
+    "packageName": "com.other.app"
+  }
+]

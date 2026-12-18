@@ -1,0 +1,14 @@
+[
+  {
+    "review_id": "p2-phone-1",
+    "text": "Call me back on 9876543210 regarding the failed KYC upload process.",
+    "rating": 1,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-phone-2",
+    "text": "Agent asked me to dial +91 98 7654 3210 for OTP reset help again.",
+    "rating": 2,
+    "submitted_at": "2026-12-02T11:00:00Z"
+  }
+]

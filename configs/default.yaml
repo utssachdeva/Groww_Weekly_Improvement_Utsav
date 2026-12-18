@@ -1,0 +1,50 @@
+app:
+  package_id: com.nextbillion.groww
+  locale: en_IN
+  lookback_weeks: 10          # clamp 8–12 in settings
+ingest:
+  mode: public_client         # file | public_client
+  raw_glob: data/raw/*.{json,csv}
+  fetch_count: 8000           # Path B: page budget; many Play reviews are <8 words after strip
+  min_reviews_with_text: 20
+  min_words: 8                # after emoji strip; shorter reviews dropped
+  english_only: true          # discard non-English review text
+privacy:
+  redaction_token: "[redacted]"
+theme:
+  max_themes: 5
+  top_n_for_pulse: 3
+  taxonomy_version: "groww-v1"   # bump when lexicons change
+  tie_break_priority:            # highest first on score ties
+    - support_resolution
+    - trading_reliability
+    - charges_fees
+    - fo_margins
+    - investing_ux
+  chunk_size: 80                 # unused on rules-first path
+  temperature: 0.2               # unused on rules-first path
+pulse:
+  max_words: 250
+  quotes: 3
+  actions: 3
+  compose_mode: llm           # llm | template (auto-falls back to template if LLM_API_KEY unset)
+email:
+  to: ""                      # set via env PULSE_EMAIL_TO
+  subject_prefix: "Groww Weekly Pulse"
+docs:
+  document: ""                # set via env PULSE_DOC_ID (Doc ID or Docs URL)
+  heading_prefix: "Groww Review Pulse"
+  add_timestamp: true
+  separator: horizontal_rule  # none | newline | horizontal_rule
+mcp:
+  server_name: gmail-gdoc-mcp
+  url: https://gmail-gdoc-mcp.vercel.app/mcp
+llm:
+  provider: "groq"
+  model: "openai/gpt-oss-120b"   # overridden by env LLM_MODEL
+  base_url: "https://api.groq.com/openai/v1"
+  temperature: 0.2
+  max_output_tokens: 2048
+  json_mode: true
+  max_retries: 2
+  timeout_seconds: 30.0

@@ -1,0 +1,15 @@
+[
+  {
+    "review_id": "p2-clean-1",
+    "text": "SIP 5000 works fine but charts lag for 3 days during market hours.",
+    "rating": 3,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-clean-2",
+    "text": "App is good overall but KYC takes too long for new users today.",
+    "rating": 4,
+    "submitted_at": "2026-12-02T11:00:00Z",
+    "title": "Decent experience"
+  }
+]

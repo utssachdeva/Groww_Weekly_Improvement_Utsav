@@ -1,0 +1,50 @@
+[
+  {
+    "reviewId": "r-ok",
+    "content": "Valid rating review with enough English words to keep.",
+    "score": 3,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-zero",
+    "content": "Rating zero should drop even with enough English words here.",
+    "score": 0,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-six",
+    "content": "Rating six should drop even with enough English words here too.",
+    "score": 6,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-float",
+    "content": "Non integer float rating should drop with enough English words.",
+    "score": 4.7,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-word",
+    "content": "Word rating should drop even with enough English words present.",
+    "score": "five",
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-null",
+    "content": "Null rating should drop even with enough English words present.",
+    "score": null,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "r-str3",
+    "content": "String three coerces and this English sentence has eight words.",
+    "score": "3",
+    "at": "2026-12-02T00:00:00Z"
+  },
+  {
+    "reviewId": "r-empty-text",
+    "content": "   ",
+    "score": 4,
+    "at": "2026-12-02T00:00:00Z"
+  }
+]

@@ -1,0 +1,14 @@
+[
+  {
+    "review_id": "p2-hi-clean",
+    "text": "App is slow during peak but overall ठीक है for daily trading needs.",
+    "rating": 3,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-hi-pii",
+    "text": "कृपया user@gmail.com पर जवाब दें about my stuck withdrawal request.",
+    "rating": 1,
+    "submitted_at": "2026-12-02T11:00:00Z"
+  }
+]

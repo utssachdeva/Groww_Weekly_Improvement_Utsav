@@ -1,0 +1,14 @@
+[
+  {
+    "reviewId": "emoji-only",
+    "content": "⭐⭐⭐🔥💯",
+    "score": 3,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "emoji-mixed",
+    "content": "KYC keeps failing after uploading Aadhaar photo 😡 Support chat never connects.",
+    "score": 1,
+    "at": "2026-12-02T00:00:00Z"
+  }
+]

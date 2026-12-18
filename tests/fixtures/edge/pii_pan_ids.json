@@ -1,0 +1,14 @@
+[
+  {
+    "review_id": "p2-pan-1",
+    "text": "My PAN is ABCDE1234F and verification still fails every single morning.",
+    "rating": 1,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-id-1",
+    "text": "Account number 123456789012 keeps getting rejected during bank payout.",
+    "rating": 2,
+    "submitted_at": "2026-12-02T11:00:00Z"
+  }
+]

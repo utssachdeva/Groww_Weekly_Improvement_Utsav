@@ -1,0 +1,14 @@
+[
+  {
+    "reviewId": "short-7",
+    "content": "App is slow and often crashes today",
+    "score": 1,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "short-8",
+    "content": "App is slow and often crashes during orders",
+    "score": 2,
+    "at": "2026-12-02T00:00:00Z"
+  }
+]

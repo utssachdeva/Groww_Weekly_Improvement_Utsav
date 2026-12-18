@@ -1,0 +1,14 @@
+[
+  {
+    "reviewId": "hi-only",
+    "content": "ऐप बहुत अच्छा है लेकिन केवाईसी में बहुत समस्या आ रही है हर बार",
+    "score": 2,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "en-ok",
+    "content": "KYC keeps failing after uploading Aadhaar photo. Support chat never connects properly.",
+    "score": 1,
+    "at": "2026-12-02T00:00:00Z"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "gmail-gdoc-mcp": {
+      "url": "https://gmail-gdoc-mcp.vercel.app/mcp",
+      "headers": {
+        "Authorization": "Bearer ${env:MCP_API_KEY}"
+      }
+    }
+  }
+}

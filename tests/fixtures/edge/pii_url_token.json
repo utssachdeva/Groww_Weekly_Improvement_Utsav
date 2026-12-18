@@ -1,0 +1,14 @@
+[
+  {
+    "review_id": "p2-url-1",
+    "text": "Link https://x.example/?email=a@b.com opened a blank page during login flow.",
+    "rating": 1,
+    "submitted_at": "2026-12-01T10:00:00Z"
+  },
+  {
+    "review_id": "p2-url-2",
+    "text": "Reset page https://app.example/reset?token=abc123xyz failed after three tries.",
+    "rating": 2,
+    "submitted_at": "2026-12-02T11:00:00Z"
+  }
+]

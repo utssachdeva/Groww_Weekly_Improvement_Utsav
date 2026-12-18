@@ -1,0 +1,29 @@
+[
+  {
+    "reviewId": "same-id",
+    "content": "First copy of duplicate id with enough English words kept.",
+    "score": 2,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "reviewId": "same-id",
+    "content": "Second copy should be collapsed with enough English words here.",
+    "score": 2,
+    "at": "2026-12-01T00:00:00Z"
+  },
+  {
+    "content": "No store id row A with enough English words for the filter.",
+    "score": 1,
+    "at": "2026-12-02T00:00:00Z"
+  },
+  {
+    "content": "No store id row A with enough English words for the filter.",
+    "score": 1,
+    "at": "2026-12-02T00:00:00Z"
+  },
+  {
+    "content": "No store id unique B with enough English words for the filter.",
+    "score": 3,
+    "at": "2026-12-03T00:00:00Z"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "week_id": "2026-W51",
+  "redaction_token": "[redacted]",
+  "input_count": 1115,
+  "kept": 1115,
+  "scrubbed": 0,
+  "dropped_empty_after_scrub": 0,
+  "flags_histogram": {},
+  "flagged_reviews": []
+}

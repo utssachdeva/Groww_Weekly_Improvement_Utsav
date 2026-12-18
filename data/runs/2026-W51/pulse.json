@@ -1,0 +1,77 @@
+{
+  "week_id": "2026-W51",
+  "title": "Groww Weekly Review Pulse — 2026-W51",
+  "headline": "This week users flagged support failures, investing UX hiccups, and trading reliability problems as the primary concerns.",
+  "compose_mode": "llm",
+  "compose_fallback_reason": null,
+  "llm_usage": {
+    "model": "openai/gpt-oss-120b",
+    "input_tokens": 1093,
+    "output_tokens": 1611
+  },
+  "top_themes": [
+    {
+      "theme_id": "support_resolution",
+      "label": "Support & resolution failures",
+      "summary": "Support issues dominate with 148 reviews, avg rating 1.7 and 81% of them 1‑2 stars, highlighting poor customer service.",
+      "count": 148,
+      "avg_rating": 1.6622,
+      "severity_score": 494.0
+    },
+    {
+      "theme_id": "investing_ux",
+      "label": "Investing UX (SIP, portfolio, KYC, payouts)",
+      "summary": "Investing UX receives 671 mentions, avg rating 3.5, with 31% low‑star reviews, indicating mixed sentiment around SIP and IPO flows.",
+      "count": 671,
+      "avg_rating": 3.544,
+      "severity_score": 312.0
+    },
+    {
+      "theme_id": "trading_reliability",
+      "label": "App & trading reliability",
+      "summary": "App reliability concerns appear in 86 reviews, avg rating 1.8 and 76% low‑star, pointing to order glitches and lag.",
+      "count": 86,
+      "avg_rating": 1.7907,
+      "severity_score": 276.0
+    }
+  ],
+  "quotes": [
+    {
+      "text": "Very Poor Service and Customer Support I strongly advise everyone not to open an ipo or invest in any shares through this app. The customer support is extremely disappointing, and there is no proper",
+      "theme_id": "support_resolution",
+      "rating": 1,
+      "review_id": "b6de6e18-31cf-4215-a951-a146bf688407"
+    },
+    {
+      "text": "i applied atleast 5 ipo but none of allotment shares received, my frend also applied same ipo, same lot size, same time and all of above allotment success, using zerodha kite app.but why my ipo",
+      "theme_id": "investing_ux",
+      "rating": 1,
+      "review_id": "2f8aed75-5e93-470a-bef7-6f53771544a8"
+    },
+    {
+      "text": "now day's, application not working properly, response and laggy .",
+      "theme_id": "trading_reliability",
+      "rating": 2,
+      "review_id": "167e1ec8-fe10-4d8c-a07b-fcc3455526eb"
+    }
+  ],
+  "actions": [
+    {
+      "title": "Enhance support response workflow",
+      "rationale": "Reduce 1‑2 star share by improving response times and training agents to address IPO queries.",
+      "owner_hint": "Support"
+    },
+    {
+      "title": "Simplify IPO allocation UI",
+      "rationale": "Address 31% low‑star feedback by clarifying allotment status and streamlining SIP entry steps.",
+      "owner_hint": "Product"
+    },
+    {
+      "title": "Stabilize order execution",
+      "rationale": "Target 76% low‑star share by fixing glitches, reducing lag, and improving order confirmation reliability.",
+      "owner_hint": "Growth"
+    }
+  ],
+  "word_count": 238,
+  "doc_url": null
+}
